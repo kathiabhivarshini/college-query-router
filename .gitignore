@@ -1,0 +1,9 @@
+# Never commit secrets
+*.pem
+*.key
+.env
+credentials
+.aws/
+__pycache__/
+*.pyc
+.vscode/

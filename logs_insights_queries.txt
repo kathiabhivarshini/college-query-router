@@ -1,0 +1,9 @@
+# CloudWatch -> Log analytics -> choose log group /aws/lambda/query-router
+
+# 1. Unanswered questions
+fields @timestamp, unmatchedQuery
+| filter Fallback = 1
+| sort @timestamp desc
+
+# 2. Match count, fallback count and average latency
+stats sum(Matched) as matched_count, sum(Fallback) as fallback_count, avg(LatencyMs) as avg_latency_ms
