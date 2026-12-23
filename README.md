@@ -1,5 +1,6 @@
 # College Admission Query Assistant
 
+LIVE-STREAMING : http://16.178.208.53/
 A serverless keyword-based query router. It cleans a student's question, matches it
 against curated keywords in DynamoDB, returns a predefined answer, and logs
 unanswered questions, match counts and latency in CloudWatch.
